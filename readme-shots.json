@@ -1,0 +1,28 @@
+{
+  "shots": [
+    {
+      "output": "docs/csv.svg",
+      "command": [
+        "secid-check",
+        "csv",
+        "examples/ids.csv",
+        "--type-col",
+        "type"
+      ],
+      "expect_exit": 1,
+      "cols": 100,
+      "title": "secid-check csv examples/ids.csv --type-col type"
+    },
+    {
+      "output": "docs/id.svg",
+      "command": [
+        "secid-check",
+        "id",
+        "US00AAAA0004"
+      ],
+      "expect_exit": 0,
+      "cols": 80,
+      "title": "secid-check id US00AAAA0004"
+    }
+  ]
+}
