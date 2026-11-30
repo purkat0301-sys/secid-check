@@ -1,0 +1,11 @@
+type,id,note
+isin,US00AAAA0004,fictional valid ISIN
+cusip,00000A008,fictional valid CUSIP
+sedol,B000009,fictional valid SEDOL
+lei,000000AAAAAAAAAAAA55,fictional valid LEI
+gtin,0000000000000,fictional valid GTIN-13
+gtin,12345670,fictional valid GTIN-8
+isbn,9780306406157,ISBN-13 Wikipedia check-digit example
+isbn,0306406152,ISBN-10 Wikipedia check-digit example
+isin,US00AAAA0005,bad check digit
+isin,US00,too short

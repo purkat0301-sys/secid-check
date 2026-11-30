@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="154" viewBox="0 0 456 154" role="img" aria-label="Terminal screenshot: secid-check csv examples/ids.csv --type-col type">
+<metadata>readme-shots 0.2.0; output-sha256=434206948794c70c; command=secid-check csv examples/ids.csv --type-col type</metadata>
+<rect width="456" height="154" rx="10" fill="#1e1e2e" stroke="#3a3a4d"/>
+<path d="M0 38 V10 a10 10 0 0 1 10 -10 H446 a10 10 0 0 1 10 10 V38 Z" fill="#2b2b3c"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f56"/>
+<circle cx="40" cy="19" r="6" fill="#ffbd2e"/>
+<circle cx="60" cy="19" r="6" fill="#27c93f"/>
+<text x="228.0" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#9aa0b5">secid-check csv examples/ids.csv --type-col type</text>
+<text x="18" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" textLength="420.0" lengthAdjust="spacing"><tspan fill="#7ee787" font-weight="bold">$ </tspan><tspan fill="#d8dee9" font-weight="bold">secid-check csv examples/ids.csv --type-col type</tspan></text>
+<text x="18" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="218.4" lengthAdjust="spacing"><tspan fill="#d8dee9">10 id(s): 8 ok, 2 error(s)</tspan></text>
+<text x="18" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="319.2" lengthAdjust="spacing"><tspan fill="#d8dee9">row 9: isin: US00AAAA0005 -&gt; bad-check</tspan></text>
+<text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="268.8" lengthAdjust="spacing"><tspan fill="#d8dee9">row 10: isin: US00 -&gt; bad-format</tspan></text>
+</svg>

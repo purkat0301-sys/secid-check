@@ -1,0 +1,3 @@
+10 id(s): 8 ok, 2 error(s)
+row 9: isin: US00AAAA0005 -> bad-check
+row 10: isin: US00 -> bad-format
